@@ -11,7 +11,7 @@ python-uuid-rfc9562-footgun-lab – initial
 
 ## Fresh clone transcript
 
-This lab **requires Python 3.14+** for `uuid.uuid6`, `uuid.uuid7`, `uuid.uuid8`, `uuid.NIL`, `uuid.MAX` (PEP 786 / RFC 9562). The transcript below uses `uv run --python 3.14` to provision/run CPython 3.14. uv was used **only for interpreter provisioning**, NOT for installing project dependencies.
+This lab **requires Python 3.14+** for `uuid.uuid6`, `uuid.uuid7`, `uuid.uuid8`, `uuid.NIL`, `uuid.MAX` (RFC 9562). The transcript below uses `uv run --python 3.14` to provision/run CPython 3.14. uv was used **only for interpreter provisioning**, NOT for installing project dependencies.
 
 ```bash
 $ git clone https://github.com/necat101/python-uuid-rfc9562-footgun-lab.git verify_uuid

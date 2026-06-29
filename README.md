@@ -72,7 +72,7 @@ All UUIDs are synthetic and fake. No real user IDs, session IDs, order IDs, devi
 
 ## Running
 
-**Requires Python 3.14+** (`uuid.uuid6`, `uuid.uuid7`, `uuid.uuid8`, `uuid.NIL`, `uuid.MAX` – PEP 786 / RFC 9562 support).
+**Requires Python 3.14+** (`uuid.uuid6`, `uuid.uuid7`, `uuid.uuid8`, `uuid.NIL`, `uuid.MAX`).
 
 If your system Python is older (e.g. 3.12), use `uv` to provision Python 3.14 – **uv is allowed ONLY for interpreter provisioning, NOT for installing project dependencies:**
 

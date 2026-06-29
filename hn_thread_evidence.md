@@ -12,7 +12,7 @@ HN thread read via the Hacker News CLI tool (`hackernews get-item`) **before** w
 - **Score:** 70 | **Comments:** 33
 - **Posted:** 2024-05-08
 
-This HN thread is about **RFC 9562 approval** – new UUID formats v6/v7/v8 – NOT specifically about Python. Python 3.14's stdlib `uuid` module now supports `uuid6()`, `uuid7()`, `uuid8()`, `uuid.NIL`, and `uuid.MAX` (PEP 786), which is what this lab connects to the HN discussion.
+This HN thread is about **RFC 9562 approval** – new UUID formats v6/v7/v8 – NOT specifically about Python. Python 3.14's stdlib `uuid` module now supports `uuid6()`, `uuid7()`, `uuid8()`, `uuid.NIL`, and `uuid.MAX`, which is what this lab connects to the HN discussion.
 
 ## Key HN sentiments (summarized, not quoted verbatim except where noted)
 

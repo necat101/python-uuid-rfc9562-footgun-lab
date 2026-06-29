@@ -14,19 +14,19 @@ Detailed per-method/per-case records: [`results_rows.csv`](results_rows.csv) / [
 |---|---|---|---|
 | preserve_original_identifier_text_baseline | 55 | 0 | 0.12 |
 | uuid_stdlib_availability_guard | 55 | 0 | 0.09 |
-| uuid4_random_baseline | 55 | 0 | 8.86 |
-| uuid1_privacy_caveat_observer | 55 | 0 | 2.47 |
-| uuid6_time_ordered_observer | 55 | 0 | 40.27 |
-| uuid7_time_ordered_observer | 55 | 0 | 8.55 |
-| uuid8_custom_format_observer | 55 | 0 | 1.25 |
-| uuid_parse_roundtrip_checker | 55 | 0 | 2.18 |
-| uuid_version_variant_observer | 55 | 0 | 22.14 |
-| uuid_sorting_caveat_checker | 55 | 0 | 27.14 |
-| uuid_name_based_determinism_checker | 55 | 0 | 8.33 |
-| naive_regex_uuid_detector | 55 | 0 | 0.94 |
+| uuid4_random_baseline | 55 | 0 | 7.20 |
+| uuid1_privacy_caveat_observer | 55 | 0 | 2.54 |
+| uuid6_time_ordered_observer | 55 | 0 | 42.38 |
+| uuid7_time_ordered_observer | 55 | 0 | 9.08 |
+| uuid8_custom_format_observer | 55 | 0 | 1.26 |
+| uuid_parse_roundtrip_checker | 55 | 0 | 2.76 |
+| uuid_version_variant_observer | 55 | 0 | 22.71 |
+| uuid_sorting_caveat_checker | 55 | 0 | 28.51 |
+| uuid_name_based_determinism_checker | 55 | 0 | 8.75 |
+| naive_regex_uuid_detector | 55 | 0 | 0.98 |
 | naive_uuid7_always_better_marker | 55 | 0 | 0.04 |
-| tempdir_api_caveat_marker | 55 | 0 | 0.03 |
-| serialization_and_storage_caveat_checker | 55 | 0 | 4.62 |
+| tempdir_api_caveat_marker | 55 | 0 | 0.04 |
+| serialization_and_storage_caveat_checker | 55 | 0 | 4.82 |
 | external_uniqueness_security_not_tested_marker | 55 | 0 | 0.07 |
 
 ## Tag counts
@@ -87,7 +87,7 @@ Detailed per-method/per-case records: [`results_rows.csv`](results_rows.csv) / [
 - External UUID/ULID/Snowflake/database/ORM/corpus/API calls: 0
 - HN thread accessed: yes – https://news.ycombinator.com/item?id=40307902
   - Evidence: [`hn_thread_evidence.md`](hn_thread_evidence.md)
-- tracemalloc current: 1814249 bytes, peak: 1996082 bytes
+- tracemalloc current: 1814367 bytes, peak: 1996200 bytes
 
 ## Correctness policy
 
